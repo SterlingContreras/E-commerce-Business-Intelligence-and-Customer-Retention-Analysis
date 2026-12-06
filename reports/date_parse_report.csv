@@ -1,0 +1,9 @@
+dataset,column,original_non_null_values,parse_failures
+orders,order_purchase_timestamp,99441,0
+orders,order_approved_at,99281,0
+orders,order_delivered_carrier_date,97658,0
+orders,order_delivered_customer_date,96476,0
+orders,order_estimated_delivery_date,99441,0
+order_items,shipping_limit_date,112650,0
+reviews,review_creation_date,99224,0
+reviews,review_answer_timestamp,99224,0

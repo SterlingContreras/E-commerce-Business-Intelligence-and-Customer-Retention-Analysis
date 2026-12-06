@@ -1,0 +1,10 @@
+table,expected_rows,database_rows,match
+category_translation_clean,71,71,True
+customers_clean,99441,99441,True
+geolocation_clean,738332,738332,True
+order_items_clean,112650,112650,True
+orders_clean,99441,99441,True
+payments_clean,103886,103886,True
+products_clean,32951,32951,True
+reviews_clean,99224,99224,True
+sellers_clean,3095,3095,True
