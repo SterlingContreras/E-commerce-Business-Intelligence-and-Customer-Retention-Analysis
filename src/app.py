@@ -24,28 +24,45 @@ st.caption(
 )
 
 
+
 # ============================================================
 # 2. DATABASE CONNECTION
 # ============================================================
 
-
-
 @st.cache_resource
 def get_engine():
+
+    db_config = st.secrets["database"]
+
+    host = db_config["host"]
+
+    # Require SSL for remote Neon connections.
+    # Keep local PostgreSQL connections unchanged.
+    connection_options = {}
+
+    if ".neon.tech" in host:
+        connection_options = {
+            "sslmode": "require",
+            "channel_binding": "require"
+        }
+
     connection_url = URL.create(
         drivername="postgresql+psycopg",
-        username=st.secrets["database"]["username"],
-        password=st.secrets["database"]["password"],
-        host=st.secrets["database"]["host"],
-        port=int(st.secrets["database"]["port"]),
-        database=st.secrets["database"]["database"]
+        username=db_config["username"],
+        password=db_config["password"],
+        host=host,
+        port=int(db_config["port"]),
+        database=db_config["database"],
+        query=connection_options
     )
 
-    return create_engine(connection_url)
+    return create_engine(
+        connection_url,
+        pool_pre_ping=True
+    )
 
 
 engine = get_engine()
-
 
 # ============================================================
 # 3. DATA RETRIEVAL HELPER
