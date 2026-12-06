@@ -132,6 +132,25 @@ These findings describe observed relationships in the dataset and should not be 
 
 ## Interactive Dashboard
 
+
+### Dashboard Screenshots
+
+#### Executive Overview
+![Executive Overview](images/dashboard_overview.png)
+
+#### Revenue Analysis
+![Revenue Analysis](images/dashboard_revenue.png)
+
+#### Customer Analysis
+![Customer Analysis](images/dashboard_customers.png)
+
+#### Delivery Analysis
+![Delivery Analysis](images/dashboard_delivery.png)
+
+#### Payment Analysis
+![Payment Analysis](images/dashboard_payments.png)
+
+
 The Streamlit dashboard provides five analytical sections:
 
 1. Executive Overview
