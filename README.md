@@ -1,5 +1,9 @@
 # Brazilian E-Commerce Business Intelligence & Customer Analytics
 
+[**Live Interactive Dashboard**](https://e-commerce-business-intelligence-and-customer-retention-analys.streamlit.app)
+
+Explore the deployed Streamlit dashboard, featuring revenue analysis, customer segmentation, cohort retention, delivery performance, and payment analytics.
+
 An end-to-end business intelligence project analyzing the Brazilian e-commerce marketplace using Python, PostgreSQL, SQL, and Streamlit. The project examines revenue performance, customer purchasing behavior, retention, delivery operations, seller performance, and payment trends using the Olist public dataset.
 
 ## Project Overview
